@@ -1,0 +1,41 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (NEVER commit secrets)
+.env
+.env.*
+!.env.local.example
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# local research media / slides (not needed for web deployment)
+*.mp4
+*.pptx
+/Codex PPT/
+/开题汇报/
+/video_edit_pack/
+/gigamapping/
+
+*.docx
+~$*

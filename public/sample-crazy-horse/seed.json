@@ -1,0 +1,1534 @@
+{
+  "version": 1,
+  "exported_at": "2026-12-22T21:21:48.175Z",
+  "project": {
+    "project_id": "PROJECT-W7MK2ESMX0",
+    "name": "疯马皮双肩包",
+    "brief": "复古风，老式旅行包",
+    "design_goals": "喜欢复古工装和皮具、平时需要带电脑通勤的人。同一只包会在上班和周末使用，所以外观可以粗犷，常用口袋要好开、好找。",
+    "review_focus": [
+      "结构",
+      "制造",
+      "市场",
+      "体验"
+    ],
+    "created_at": "2026-12-22T19:10:05.468Z",
+    "updated_at": "2026-12-22T19:33:31.218Z",
+    "is_sample_case": true
+  },
+  "assets": [
+    {
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "filename": "tldrawFile",
+      "view_type": "front",
+      "mime_type": "image/png",
+      "byte_length": 249110,
+      "width": 533,
+      "height": 533,
+      "asset_id": "ASSET-FRONT-563C3DV00W",
+      "version": 1,
+      "uploaded_at": "2026-12-22T19:17:03.384Z",
+      "direction_tag": "复古机能",
+      "multi_tags": [
+        "复古机能",
+        "深色皮革",
+        "方正造型",
+        "多口袋收纳"
+      ],
+      "direction_reason": "深色皮质结合复杂绑带与多口袋，呈现硬朗复古机能风。",
+      "public_url": "/sample-crazy-horse/bag-01.png"
+    },
+    {
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "filename": "tldrawFile",
+      "view_type": "other",
+      "mime_type": "image/png",
+      "byte_length": 283018,
+      "width": 533,
+      "height": 533,
+      "asset_id": "ASSET-OTHER-563SURQ510",
+      "version": 1,
+      "uploaded_at": "2026-12-22T19:17:03.400Z",
+      "direction_tag": "极简复古",
+      "multi_tags": [
+        "极简复古",
+        "疯马皮感",
+        "方正造型",
+        "单扣翻盖"
+      ],
+      "direction_reason": "造型极简方正，单皮带扣设计，突出皮革自然纹理。",
+      "public_url": "/sample-crazy-horse/bag-02.png"
+    },
+    {
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "filename": "tldrawFile",
+      "view_type": "other",
+      "mime_type": "image/png",
+      "byte_length": 613057,
+      "width": 800,
+      "height": 800,
+      "asset_id": "ASSET-OTHER-564EB4MGZ9",
+      "version": 2,
+      "uploaded_at": "2026-12-22T19:17:03.422Z",
+      "direction_tag": "卷口复古",
+      "multi_tags": [
+        "卷口复古",
+        "卷口设计",
+        "方正造型",
+        "前置贴袋"
+      ],
+      "direction_reason": "经典卷口结构搭配前置功能袋，复古户外风格明显。",
+      "public_url": "/sample-crazy-horse/bag-03.png"
+    },
+    {
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "filename": "tldrawFile",
+      "view_type": "other",
+      "mime_type": "image/png",
+      "byte_length": 395913,
+      "width": 750,
+      "height": 750,
+      "asset_id": "ASSET-OTHER-5651RU6H1C",
+      "version": 3,
+      "uploaded_at": "2026-12-22T19:17:03.445Z",
+      "direction_tag": "柔和复古",
+      "multi_tags": [
+        "柔和复古",
+        "柔和造型",
+        "圆润翻盖",
+        "前置拉链"
+      ],
+      "direction_reason": "轮廓线条圆润柔和，翻盖与前袋设计偏向日常休闲。",
+      "public_url": "/sample-crazy-horse/bag-04.png"
+    },
+    {
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "filename": "tldrawFile",
+      "view_type": "other",
+      "mime_type": "image/png",
+      "byte_length": 286779,
+      "width": 600,
+      "height": 600,
+      "asset_id": "ASSET-OTHER-565OKFYDQ1",
+      "version": 4,
+      "uploaded_at": "2026-12-22T19:17:03.468Z",
+      "direction_tag": "经典复古",
+      "multi_tags": [
+        "经典复古",
+        "双扣翻盖",
+        "柔和造型",
+        "抽绳收口"
+      ],
+      "direction_reason": "传统双扣翻盖加抽绳结构，造型饱满，经典学院复古风。",
+      "public_url": "/sample-crazy-horse/bag-05.png"
+    },
+    {
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "filename": "tldrawFile",
+      "view_type": "other",
+      "mime_type": "image/png",
+      "byte_length": 284086,
+      "width": 533,
+      "height": 533,
+      "asset_id": "ASSET-OTHER-5668X0ELTU",
+      "version": 5,
+      "uploaded_at": "2026-12-22T19:17:03.488Z",
+      "direction_tag": "卷口复古",
+      "multi_tags": [
+        "卷口复古",
+        "卷口设计",
+        "方正造型",
+        "多功能袋"
+      ],
+      "direction_reason": "与方案3高度相似的卷口结构，强调皮革做旧质感。",
+      "public_url": "/sample-crazy-horse/bag-06.png"
+    },
+    {
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "filename": "tldrawFile",
+      "view_type": "other",
+      "mime_type": "image/png",
+      "byte_length": 492446,
+      "width": 600,
+      "height": 600,
+      "asset_id": "ASSET-OTHER-566PMQRNC0",
+      "version": 6,
+      "uploaded_at": "2026-12-22T19:17:03.505Z",
+      "direction_tag": "经典复古",
+      "multi_tags": [
+        "经典复古",
+        "双扣翻盖",
+        "柔和造型",
+        "多口袋"
+      ],
+      "direction_reason": "经典双扣翻盖造型，配色较浅，视觉感受温和复古。",
+      "public_url": "/sample-crazy-horse/bag-07.png"
+    },
+    {
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "filename": "tldrawFile",
+      "view_type": "other",
+      "mime_type": "image/png",
+      "byte_length": 326002,
+      "width": 533,
+      "height": 533,
+      "asset_id": "ASSET-OTHER-567B3Y2I9Y",
+      "version": 7,
+      "uploaded_at": "2026-12-22T19:17:03.527Z",
+      "direction_tag": "学院复古",
+      "multi_tags": [
+        "学院复古",
+        "圆弧翻盖",
+        "柔和造型",
+        "双前袋"
+      ],
+      "direction_reason": "圆弧翻盖搭配对称双前袋，具有浓郁的复古学院气息。",
+      "public_url": "/sample-crazy-horse/bag-08.png"
+    },
+    {
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "filename": "tldrawFile",
+      "view_type": "other",
+      "mime_type": "image/png",
+      "byte_length": 278927,
+      "width": 533,
+      "height": 533,
+      "asset_id": "ASSET-OTHER-567Z3ZO8EX",
+      "version": 8,
+      "uploaded_at": "2026-12-22T19:17:03.551Z",
+      "direction_tag": "商务复古",
+      "multi_tags": [
+        "商务复古",
+        "全拉链式",
+        "方正造型",
+        "多仓收纳"
+      ],
+      "direction_reason": "摒弃翻盖采用全拉链多仓设计，偏向现代商务复古功能。",
+      "public_url": "/sample-crazy-horse/bag-09.png"
+    },
+    {
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "filename": "tldrawFile",
+      "view_type": "other",
+      "mime_type": "image/png",
+      "byte_length": 185109,
+      "width": 533,
+      "height": 533,
+      "asset_id": "ASSET-OTHER-568M693WZ3",
+      "version": 9,
+      "uploaded_at": "2026-12-22T19:17:03.574Z",
+      "direction_tag": "硬挺复古",
+      "multi_tags": [
+        "硬挺复古",
+        "硬挺方正",
+        "公文包型",
+        "双带装饰"
+      ],
+      "direction_reason": "极度方正硬挺的公文包造型，双皮带贯穿，风格严谨。",
+      "public_url": "/sample-crazy-horse/bag-10.png"
+    },
+    {
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "filename": "tldrawFile",
+      "view_type": "other",
+      "mime_type": "image/png",
+      "byte_length": 2000440,
+      "width": 1254,
+      "height": 1254,
+      "asset_id": "ASSET-OTHER-KJSUDM9PDG",
+      "version": 10,
+      "uploaded_at": "2026-12-22T19:29:00.990Z",
+      "direction_tag": "卷口复古",
+      "multi_tags": [
+        "卷口复古",
+        "卷口设计",
+        "方正造型",
+        "黄铜配件"
+      ],
+      "direction_reason": "标准卷口复古背包，黄铜配件点缀，皮革纹理丰富。",
+      "public_url": "/sample-crazy-horse/bag-11.png"
+    },
+    {
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "filename": "tldrawFile",
+      "view_type": "other",
+      "mime_type": "image/png",
+      "byte_length": 2000440,
+      "width": 1254,
+      "height": 1254,
+      "asset_id": "ASSET-OTHER-KUJEM8XZ44",
+      "version": 11,
+      "uploaded_at": "2026-12-22T19:29:14.906Z",
+      "direction_tag": "卷口复古",
+      "multi_tags": [
+        "卷口复古",
+        "卷口设计",
+        "方正造型",
+        "黄铜配件"
+      ],
+      "direction_reason": "与方案11视觉上几乎一致，同为卷口复古方向。",
+      "public_url": "/sample-crazy-horse/bag-12.png"
+    },
+    {
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "filename": "tldrawFile",
+      "view_type": "other",
+      "mime_type": "image/png",
+      "byte_length": 2147775,
+      "width": 1254,
+      "height": 1254,
+      "asset_id": "ASSET-OTHER-L17VZ6LRAA",
+      "version": 12,
+      "uploaded_at": "2026-12-22T19:29:23.563Z",
+      "direction_tag": "卷口复古",
+      "multi_tags": [
+        "卷口复古",
+        "卷口设计",
+        "方正造型",
+        "插扣前袋"
+      ],
+      "direction_reason": "卷口结构微调，前袋扣具变化，整体仍属卷口复古类。",
+      "public_url": "/sample-crazy-horse/bag-13.png"
+    },
+    {
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "filename": "tldrawFile",
+      "view_type": "other",
+      "mime_type": "image/png",
+      "byte_length": 2061515,
+      "width": 1254,
+      "height": 1254,
+      "asset_id": "ASSET-OTHER-MP3Z9GB4ML",
+      "version": 13,
+      "uploaded_at": "2026-12-22T19:58:40.799Z",
+      "direction_tag": "卷口复古",
+      "multi_tags": [
+        "卷口复古",
+        "卷口设计",
+        "方正造型",
+        "插扣前袋"
+      ],
+      "direction_reason": "与方案13高度相似，卷口复古方向的重复探索。",
+      "public_url": "/sample-crazy-horse/bag-14.png"
+    },
+    {
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "filename": "tldrawFile",
+      "view_type": "other",
+      "mime_type": "image/png",
+      "byte_length": 2063419,
+      "width": 1254,
+      "height": 1254,
+      "asset_id": "ASSET-OTHER-N9SGMUUXUL",
+      "version": 14,
+      "uploaded_at": "2026-12-22T19:59:07.600Z",
+      "direction_tag": "卷口复古",
+      "multi_tags": [
+        "卷口复古",
+        "卷口设计",
+        "方正造型",
+        "龙虾扣具"
+      ],
+      "direction_reason": "卷口结构搭配龙虾扣配件，在五金细节上做差异化。",
+      "public_url": "/sample-crazy-horse/bag-15.png"
+    }
+  ],
+  "reviews": [
+    {
+      "review_id": "REVIEW-3R7CPQAZ5",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "phase": "round1_completed",
+      "cross_exam_locked": false,
+      "agents": [
+        {
+          "agentRole": "structure",
+          "status": "completed",
+          "startedAt": "2026-12-22T19:34:11.449Z",
+          "completedAt": "2026-12-22T19:34:54.365Z",
+          "durationMs": 42916,
+          "analysisNote": "4张图展示同一复古卷盖双肩包的不同视角与方案变体：外部可见卷盖、双竖向皮带、前拉链袋、前翻盖小袋、双侧敞口袋及顶部短提手，图2补充背面双肩带。资料未提供尺寸、材料、内部展开/剖面、背面正视图与测试数据，无法验证电脑独立缓冲隔层、连接件承重、可拆肩带及耐用性；以下仅基于可见外部结构提出发现。",
+          "issues": [
+            {
+              "issue_id": "ISSUE-STR-QAZ5-01",
+              "project_id": "PROJECT-W7MK2ESMX0",
+              "review_id": "REVIEW-3R7CPQAZ5",
+              "agent_role": "structure",
+              "asset_id": "ASSET-OTHER-L17VZ6LRAA",
+              "design_object": "前部口袋分区与复古旅行包主结构",
+              "location": {
+                "type": "normalized_bbox",
+                "x": 0.24,
+                "y": 0.33,
+                "width": 0.38,
+                "height": 0.31
+              },
+              "issue_type": "设计价值亮点",
+              "finding_kind": "value",
+              "related_criteria": [
+                "外观风格",
+                "口袋易用性",
+                "目标用户适配"
+              ],
+              "description": "前部多层口袋分区直观，强化了老式旅行包的实用识别。横向拉链袋与下方翻盖小袋、两侧敞口袋形成清晰的小物取放层级，前袋位于正面主视觉区，用户无需翻找即可定位常用口袋；卷盖加双竖带构成经典旅行包轮廓，符合复古工装/皮具偏好。",
+              "evidence": [
+                "图4正面：卷盖与两条竖向皮带贯穿盖面；前部上方为横向拉链袋，下方为带竖向皮带与金属针扣的翻盖小袋，左右各一敞口侧袋。",
+                "图1、图3同样可见前部拉链袋+翻盖小袋+双侧袋的组合，前袋位置一致。"
+              ],
+              "potential_impact": "正向：提升目标用户对复古旅行包风格的识别与常用口袋的直觉可达性；结构语言统一有利于产品系列化。",
+              "suggestion": "保留前部三个分区层级与卷盖轮廓；在细化设计中优先保证前袋开口宽度、拉链顺滑度与侧袋深度，不因复古造型牺牲取物效率。",
+              "certainty_label": "confirmed_visible",
+              "required_validation": [
+                "补充口袋内部尺寸与开口尺寸图，验证手机/钥匙/卡包等常用物取放空间。",
+                "提供拉链与针扣规格及材料，验证单手开合与耐磨性。"
+              ],
+              "model_provider": "deepseek",
+              "model_id": "deepseek-flash",
+              "system_prompt_version": "structure-v1",
+              "created_at": "2026-12-22T19:34:54.360Z"
+            },
+            {
+              "issue_id": "ISSUE-STR-QAZ5-02",
+              "project_id": "PROJECT-W7MK2ESMX0",
+              "review_id": "REVIEW-3R7CPQAZ5",
+              "agent_role": "structure",
+              "asset_id": "ASSET-OTHER-KJSUDM9PDG",
+              "design_object": "翻盖双竖带扣具与前袋扣合结构",
+              "location": {
+                "type": "normalized_bbox",
+                "x": 0.22,
+                "y": 0.27,
+                "width": 0.51,
+                "height": 0.32
+              },
+              "issue_type": "结构风险",
+              "finding_kind": "risk",
+              "related_criteria": [
+                "口袋易用性",
+                "材料工艺",
+                "多场景切换"
+              ],
+              "description": "多视图的翻盖扣具与前袋扣合方案不一致，结构尚未收敛。图3（并与图2背面一致）翻盖双竖带设方形针扣、前小袋仅铆钉皮带无扣；图1、图4翻盖竖带以铆钉/钉扣固定、前小袋改为针扣带。两套方案的五金BOM、开合步骤与缝制工序不同，且图3主仓需解开两侧针扣再翻卷盖，前袋针扣亦增加操作步骤，与通勤单手快速取物目标有差距。",
+              "evidence": [
+                "图3：翻盖下方左右各一黄铜方形针扣；前袋竖向皮带只有两枚铆钉，无金属扣。",
+                "图1、图4：翻盖双竖带在盖下以铆钉/钉扣定位，无方形针扣；前袋竖向皮带带金属针扣。",
+                "图2背面视角右侧竖带可见方形扣，与图3更接近，但肩带为深色，整体方案未统一。"
+              ],
+              "potential_impact": "若未明确最终方案，易导致五金BOM错配、缝制工序混乱与样品外观不一致；主仓多扣开合会降低频繁取电脑/物品的效率，前袋针扣不利单手开合。",
+              "suggestion": "尽快锁定唯一结构方案并出五金BOM；若保留卷盖双带，考虑改为磁吸+单点隐藏扣或快速释放扣以减少开合步骤；常用前袋优先采用磁吸/拉链，针扣仅作装饰或改为快拆五金。",
+              "certainty_label": "confirmed_visible",
+              "required_validation": [
+                "确认四图是否为同一最终方案的不同配置；若为变体，需明确主推款与SKU差异。",
+                "补充五金规格、开启力与开合步骤人机验证（模拟通勤单手取物）。",
+                "输出最终装配图与BOM，核对左右对称件与缝线加固位置。"
+              ],
+              "model_provider": "deepseek",
+              "model_id": "deepseek-flash",
+              "system_prompt_version": "structure-v1",
+              "created_at": "2026-12-22T19:34:54.360Z"
+            },
+            {
+              "issue_id": "ISSUE-STR-QAZ5-03",
+              "project_id": "PROJECT-W7MK2ESMX0",
+              "review_id": "REVIEW-3R7CPQAZ5",
+              "agent_role": "structure",
+              "asset_id": "ASSET-OTHER-5668X0ELTU",
+              "design_object": "肩带/提手连接区域与电脑收纳结构",
+              "location": {
+                "type": "normalized_bbox",
+                "x": 0.6,
+                "y": 0.02,
+                "width": 0.39,
+                "height": 0.84
+              },
+              "issue_type": "结构风险",
+              "finding_kind": "risk",
+              "related_criteria": [
+                "电脑收纳",
+                "多场景切换",
+                "材料工艺",
+                "目标用户适配"
+              ],
+              "description": "肩带提手连接与电脑独立隔层的关键结构均未被验证。所有正面图只显示顶部单条弧形提手，固定点被卷盖遮挡，无法确认是固定在主背板还是翻盖上；图2显示双肩带连接背部上沿与底侧，但未见明确快拆扣具、连接加固（套结/铆钉/补强片）及可拆结构。四图均无内部或背面开口，无法确认14–16寸独立缓冲电脑仓及其取放路径；若须经卷盖主仓取电脑，步骤偏多且缓冲保护无法判断。",
+              "evidence": [
+                "图1、图3、图4：顶部短提手为单条弧形皮革带，其根部被卷盖遮挡，连接归属不可见。",
+                "图2：背面可见两条深色肩带，上部汇聚于包背顶部，下部以调节扣连接侧底；未见快拆钩扣与可拆连接件，也无背部电脑仓拉链。",
+                "所有图片均无内部展开图、剖面或电脑仓开口，材料说明与尺寸资料未提供。"
+              ],
+              "potential_impact": "肩带/提手若仅固定在卷盖或单层背片，提拉或负重时存在撕裂、铆钉拔出风险；无快拆结构难以实现通勤/周末快速切换；电脑仓缺失将直接影响核心目标用户适配。",
+              "suggestion": "补充结构剖视图与背部正视图：明确提手锚定在主背板/承重片上，肩带连接采用补强片+套结/铆钉并用可拆钩扣；若尚未设置独立电脑仓，应在贴背侧增设带缓冲的独立拉链仓（适配14–16寸），并确保开口独立于主仓。",
+              "certainty_label": "needs_verification",
+              "required_validation": [
+                "提供内部结构展开图/纵剖面图，标注电脑仓位置、缓冲材料与开口方式。",
+                "提供肩带/提手连接节点放大图与材料厚度、缝线/铆钉规格。",
+                "补充14–16寸电脑装入后的静态与动态负重测试、提手及肩带连接强度测试。",
+                "验证肩带可拆五金（钩扣/日字扣）规格与操作力，以及通勤/周末切换步骤。"
+              ],
+              "model_provider": "deepseek",
+              "model_id": "deepseek-flash",
+              "system_prompt_version": "structure-v1",
+              "created_at": "2026-12-22T19:34:54.360Z"
+            }
+          ]
+        },
+        {
+          "agentRole": "manufacturing",
+          "status": "completed",
+          "startedAt": "2026-12-22T19:34:11.460Z",
+          "completedAt": "2026-12-22T19:34:32.356Z",
+          "durationMs": 20896,
+          "analysisNote": "基于提供的四张设计图（同一产品的不同视角及细节），该设计呈现典型的复古疯马皮/油蜡皮风格，符合Brief中“老式旅行包”与“粗犷”的定位。从制造角度观察，主要工艺涉及皮革裁剪、多层叠加缝制、五金铆接及卷口结构。由于缺乏具体的材料厚度参数（如皮革盎司数）、内部结构图及电脑隔层剖面图，无法精确评估负重后的形变风险及生产工时，以下分析基于视觉可见的工艺特征进行推断。",
+          "issues": [
+            {
+              "issue_id": "ISSUE-MAN-QAZ5-01",
+              "project_id": "PROJECT-W7MK2ESMX0",
+              "review_id": "REVIEW-3R7CPQAZ5",
+              "agent_role": "manufacturing",
+              "asset_id": "ASSET-OTHER-L17VZ6LRAA",
+              "design_object": "前幅口袋与主袋连接区域",
+              "location": {
+                "type": "normalized_bbox",
+                "x": 0.25,
+                "y": 0.35,
+                "width": 0.5,
+                "height": 0.4
+              },
+              "issue_type": "工艺复杂度",
+              "finding_kind": "risk",
+              "related_criteria": [
+                "材料工艺",
+                "工艺复杂度"
+              ],
+              "description": "前幅多层皮革叠加导致缝制厚度激增，需确认设备能力。",
+              "evidence": [
+                "图片显示前幅拉链袋、翻盖口袋与主袋面板存在至少三层皮革叠加，且边缘有明线装饰。"
+              ],
+              "potential_impact": "若皮革厚度超过3.5mm，普通平缝机无法穿透，需使用高头车或铲皮工艺，增加工时与成本；若未做铲皮处理，接缝处易凸起磨损衣物。",
+              "suggestion": "提供皮革厚度规格书，确认重叠区域总厚度是否在标准缝纫设备（如杜克普或重机高头车）加工范围内；建议对重叠边缘进行削薄（Skiving）处理。",
+              "certainty_label": "needs_verification",
+              "required_validation": [
+                "材料厚度参数表",
+                "工厂设备清单确认"
+              ],
+              "model_provider": "qwen",
+              "model_id": "qwen3.8-max",
+              "system_prompt_version": "manufacturing-v1",
+              "created_at": "2026-12-22T19:34:32.350Z"
+            },
+            {
+              "issue_id": "ISSUE-MAN-QAZ5-02",
+              "project_id": "PROJECT-W7MK2ESMX0",
+              "review_id": "REVIEW-3R7CPQAZ5",
+              "agent_role": "manufacturing",
+              "asset_id": "ASSET-OTHER-KJSUDM9PDG",
+              "design_object": "顶部卷口与插扣带区域",
+              "location": {
+                "type": "normalized_bbox",
+                "x": 0.2,
+                "y": 0.1,
+                "width": 0.6,
+                "height": 0.25
+              },
+              "issue_type": "设计价值亮点",
+              "finding_kind": "value",
+              "related_criteria": [
+                "外观风格",
+                "目标用户适配"
+              ],
+              "description": "卷口配合双针明线工艺，强化复古工装质感且结构稳固。",
+              "evidence": [
+                "顶部卷口处可见清晰的双排车线，皮带穿过金属日字扣固定，视觉上呈现经典的老式旅行包特征。"
+              ],
+              "potential_impact": "双针线迹不仅美观，还能有效防止卷口边缘散脱，提升耐用性，符合“耐磨耐老化”的预期。",
+              "suggestion": "保持当前双针线距设计，建议指定使用高强度的尼龙邦迪线以匹配粗犷风格并确保强度。",
+              "certainty_label": "confirmed_visible",
+              "required_validation": [],
+              "model_provider": "qwen",
+              "model_id": "qwen3.8-max",
+              "system_prompt_version": "manufacturing-v1",
+              "created_at": "2026-12-22T19:34:32.350Z"
+            },
+            {
+              "issue_id": "ISSUE-MAN-QAZ5-03",
+              "project_id": "PROJECT-W7MK2ESMX0",
+              "review_id": "REVIEW-3R7CPQAZ5",
+              "agent_role": "manufacturing",
+              "asset_id": "ASSET-OTHER-5668X0ELTU",
+              "design_object": "肩带连接与背部区域",
+              "location": {
+                "type": "normalized_bbox",
+                "x": 0.7,
+                "y": 0.2,
+                "width": 0.25,
+                "height": 0.6
+              },
+              "issue_type": "结构风险",
+              "finding_kind": "risk",
+              "related_criteria": [
+                "电脑收纳",
+                "多场景切换"
+              ],
+              "description": "未见独立电脑仓开口，卷口结构可能导致取放电脑不便。",
+              "evidence": [
+                "侧面图显示肩带直接缝合于包身，未见明显的背部独立拉链开口；主仓入口依赖顶部卷口解开。"
+              ],
+              "potential_impact": "Brief要求“稳妥放入14-16寸电脑”，若必须解开卷口和插扣才能取电脑，违背“常用口袋好开”的体验目标；且满载时卷口处受力集中，易导致变形。",
+              "suggestion": "核实是否设计有背部独立电脑仓拉链；若无，建议评估在侧边增加拉链开口或在卷口内部增加磁吸快开结构的可行性。",
+              "certainty_label": "needs_verification",
+              "required_validation": [
+                "背面结构图",
+                "内部剖面图"
+              ],
+              "model_provider": "qwen",
+              "model_id": "qwen3.8-max",
+              "system_prompt_version": "manufacturing-v1",
+              "created_at": "2026-12-22T19:34:32.350Z"
+            }
+          ]
+        },
+        {
+          "agentRole": "market",
+          "status": "completed",
+          "startedAt": "2026-12-22T19:34:11.471Z",
+          "completedAt": "2026-12-22T19:34:31.488Z",
+          "durationMs": 20017,
+          "analysisNote": "四张图片展示了同一款复古疯马皮卷口双肩包的不同视角及五金细节变体。设计风格高度契合Brief中“复古工装”与“老式旅行包”的定位，视觉质感强烈。主要市场风险在于：1. 全皮材质导致的自重问题可能劝退部分通勤用户；2. 正面口袋的插扣/针扣设计在高频通勤场景下的易用性存疑；3. 缺乏背部透气与电脑仓独立性的视觉证据。因未提供尺寸与材料参数，以下关于重量与容纳能力的判断均标记为需验证。",
+          "issues": [
+            {
+              "issue_id": "ISSUE-MAR-QAZ5-01",
+              "project_id": "PROJECT-W7MK2ESMX0",
+              "review_id": "REVIEW-3R7CPQAZ5",
+              "agent_role": "market",
+              "asset_id": "ASSET-OTHER-564EB4MGZ9",
+              "design_object": "整体材质与轮廓",
+              "location": {
+                "type": "normalized_bbox",
+                "x": 0.15,
+                "y": 0.1,
+                "width": 0.7,
+                "height": 0.8
+              },
+              "issue_type": "设计价值亮点",
+              "finding_kind": "value",
+              "related_criteria": [
+                "外观风格",
+                "目标用户适配"
+              ],
+              "description": "疯马皮纹理与卷口造型精准击中复古工装受众审美，具备高溢价潜力。",
+              "evidence": [
+                "图片可见明显的皮革自然纹理与做旧色泽",
+                "Brief提及目标用户喜欢复古工装和皮具"
+              ],
+              "potential_impact": "极强的视觉吸引力有助于在同类竞品中建立差异化，符合“老式旅行包”的情感价值定位。",
+              "suggestion": "营销时强调皮革随时间产生的包浆变化（Patina），强化“越用越有味道”的用户粘性。",
+              "certainty_label": "confirmed_visible",
+              "required_validation": [],
+              "model_provider": "qwen",
+              "model_id": "qwen3.8-max",
+              "system_prompt_version": "market-v1",
+              "created_at": "2026-12-22T19:34:31.483Z"
+            },
+            {
+              "issue_id": "ISSUE-MAR-QAZ5-02",
+              "project_id": "PROJECT-W7MK2ESMX0",
+              "review_id": "REVIEW-3R7CPQAZ5",
+              "agent_role": "market",
+              "asset_id": "ASSET-OTHER-L17VZ6LRAA",
+              "design_object": "前幅主口袋扣具",
+              "location": {
+                "type": "normalized_bbox",
+                "x": 0.38,
+                "y": 0.55,
+                "width": 0.2,
+                "height": 0.25
+              },
+              "issue_type": "使用体验风险",
+              "finding_kind": "risk",
+              "related_criteria": [
+                "口袋易用性"
+              ],
+              "description": "前袋采用皮带针扣闭合，单手操作繁琐，违背通勤场景“好开、好找”的核心需求。",
+              "evidence": [
+                "图1/2/4显示前袋为传统的皮带穿过针扣结构",
+                "Brief明确要求“常用口袋要好开”"
+              ],
+              "potential_impact": "通勤途中取放物品（如门禁卡、耳机）效率极低，可能导致用户闲置该口袋或产生挫败感，降低产品复购率。",
+              "suggestion": "建议改为磁吸扣隐藏于皮带下，或使用复古风格的龙虾扣/插扣，保留外观的同时提升开合效率。",
+              "certainty_label": "needs_verification",
+              "required_validation": [
+                "确认是否有磁吸辅助结构",
+                "进行单手开合测试"
+              ],
+              "model_provider": "qwen",
+              "model_id": "qwen3.8-max",
+              "system_prompt_version": "market-v1",
+              "created_at": "2026-12-22T19:34:31.483Z"
+            },
+            {
+              "issue_id": "ISSUE-MAR-QAZ5-03",
+              "project_id": "PROJECT-W7MK2ESMX0",
+              "review_id": "REVIEW-3R7CPQAZ5",
+              "agent_role": "market",
+              "asset_id": "ASSET-OTHER-5668X0ELTU",
+              "design_object": "背负系统与侧面",
+              "location": {
+                "type": "normalized_bbox",
+                "x": 0.7,
+                "y": 0.2,
+                "width": 0.25,
+                "height": 0.6
+              },
+              "issue_type": "定位偏差",
+              "finding_kind": "risk",
+              "related_criteria": [
+                "目标用户适配",
+                "电脑收纳"
+              ],
+              "description": "全皮结构暗示高自重，且未见背部缓冲与独立电脑仓证据，存在劝退通勤用户的风险。",
+              "evidence": [
+                "图2显示肩带较宽但背部细节不可见",
+                "Brief要求带电脑通勤",
+                "未提供剖面图或尺寸"
+              ],
+              "potential_impact": "若包身自重超过1.5kg且缺乏背部透气海绵，叠加16寸电脑后总重将超出舒适阈值，导致“只能周末用，无法上班背”的定位偏差。",
+              "suggestion": "必须补充背部透气棉层设计；明确电脑仓是否为悬浮式独立隔层；需提供空包重量数据以评估市场接受度。",
+              "certainty_label": "insufficient_data",
+              "required_validation": [
+                "背部结构爆炸图",
+                "空包称重数据",
+                "电脑仓剖面图"
+              ],
+              "model_provider": "qwen",
+              "model_id": "qwen3.8-max",
+              "system_prompt_version": "market-v1",
+              "created_at": "2026-12-22T19:34:31.483Z"
+            }
+          ]
+        },
+        {
+          "agentRole": "experience",
+          "status": "completed",
+          "startedAt": "2026-12-22T19:34:11.482Z",
+          "completedAt": "2026-12-22T19:34:28.762Z",
+          "durationMs": 17280,
+          "analysisNote": "已完成独立视角分析",
+          "issues": [
+            {
+              "issue_id": "ISSUE-EXP-QAZ5-01",
+              "project_id": "PROJECT-W7MK2ESMX0",
+              "review_id": "REVIEW-3R7CPQAZ5",
+              "agent_role": "experience",
+              "asset_id": "ASSET-OTHER-L17VZ6LRAA",
+              "design_object": "前幅拉链口袋与侧边插袋组合",
+              "location": {
+                "type": "normalized_bbox",
+                "x": 0.28,
+                "y": 0.38,
+                "width": 0.45,
+                "height": 0.25
+              },
+              "issue_type": "设计价值亮点",
+              "finding_kind": "value",
+              "related_criteria": [
+                "口袋易用性"
+              ],
+              "description": "前置横向拉链袋配合两侧开放式插袋，构建了无需解开主扣即可取物的快捷动线。该布局有效解决了复古翻盖包“取物繁琐”的痛点，符合通勤场景下对手机、交通卡等高频物品的单手盲操需求。",
+              "evidence": [
+                "图4清晰展示了位于主翻盖下方的独立拉链仓及两侧无遮挡插袋结构"
+              ],
+              "potential_impact": "显著提升日常通勤效率，平衡了复古造型与现代功能性之间的矛盾，是支撑“上班/周末双场景”的核心体验点。",
+              "suggestion": "建议保留此分区逻辑；需验证拉链袋内部深度是否足以容纳大屏手机且不影响外部轮廓平整度。",
+              "certainty_label": "confirmed_visible",
+              "required_validation": [
+                "实物样品取物手感测试",
+                "拉链袋内衬材质耐磨性确认"
+              ],
+              "model_provider": "qwen",
+              "model_id": "qwen4-max",
+              "system_prompt_version": "experience-v1",
+              "created_at": "2026-12-22T19:34:28.754Z"
+            },
+            {
+              "issue_id": "ISSUE-EXP-QAZ5-02",
+              "project_id": "PROJECT-W7MK2ESMX0",
+              "review_id": "REVIEW-3R7CPQAZ5",
+              "agent_role": "experience",
+              "asset_id": "ASSET-OTHER-KJSUDM9PDG",
+              "design_object": "主仓双皮带针扣开合系统",
+              "location": {
+                "type": "normalized_bbox",
+                "x": 0.25,
+                "y": 0.28,
+                "width": 0.5,
+                "height": 0.15
+              },
+              "issue_type": "使用体验风险",
+              "finding_kind": "risk",
+              "related_criteria": [
+                "口袋易用性",
+                "多场景切换"
+              ],
+              "description": "主仓采用传统双针扣固定，缺乏磁吸或快拆辅助结构，导致高频存取电脑时操作耗时过长。在通勤安检、会议室快速取机等场景下，双手解扣动作会成为明显的体验瓶颈。",
+              "evidence": [
+                "图3显示主翻盖完全依赖两条长皮带的穿孔针扣固定，未见隐藏式磁吸或挂钩等快开结构"
+              ],
+              "potential_impact": "违背Brief中“常用口袋好开”的原则（若用户将电脑视为主仓常取物），可能导致用户在赶时间时放弃使用该包，降低通勤适配度。",
+              "suggestion": "建议在皮带内侧增加隐形强磁吸作为日常闭合手段，针扣仅作为装饰或满载加固时使用；或改用复古风格的钩扣替代针扣。",
+              "certainty_label": "needs_verification",
+              "required_validation": [
+                "开合结构剖面图或五金选型表",
+                "模拟通勤场景下的单手/双手开合计时测试"
+              ],
+              "model_provider": "qwen",
+              "model_id": "qwen4-max",
+              "system_prompt_version": "experience-v1",
+              "created_at": "2026-12-22T19:34:28.754Z"
+            },
+            {
+              "issue_id": "ISSUE-EXP-QAZ5-03",
+              "project_id": "PROJECT-W7MK2ESMX0",
+              "review_id": "REVIEW-3R7CPQAZ5",
+              "agent_role": "experience",
+              "asset_id": "ASSET-OTHER-5668X0ELTU",
+              "design_object": "肩带连接处与背部贴合面",
+              "location": {
+                "type": "normalized_bbox",
+                "x": 0.65,
+                "y": 0.1,
+                "width": 0.3,
+                "height": 0.6
+              },
+              "issue_type": "使用体验风险",
+              "finding_kind": "risk",
+              "related_criteria": [
+                "目标用户适配",
+                "电脑收纳"
+              ],
+              "description": "全皮材质包体自重较大，且图示肩带宽度较窄、背部缺乏透气缓冲垫层，长时间背负14-16寸电脑通勤易产生勒肩感与闷热感。现有视觉信息无法确认是否有针对负重的人体工学优化。",
+              "evidence": [
+                "图2侧面视角显示肩带为单层皮革样式，背部接触面平整无凸起缓冲结构，且包体厚度较大"
+              ],
+              "potential_impact": "对于每日携带电脑的通勤用户，舒适度不足可能导致产品被闲置，无法满足“同一只包上班和周末使用”的高频耐用预期。",
+              "suggestion": "需核实肩带实际宽度与填充厚度；建议加宽肩带至4cm以上并复合软垫，背部增加导流槽或三明治网眼衬垫以分散压力。",
+              "certainty_label": "insufficient_data",
+              "required_validation": [
+                "肩带截面结构与填充材料说明",
+                "背部衬垫材质参数",
+                "loaded weight (含电脑) 背负压力分布测试"
+              ],
+              "model_provider": "qwen",
+              "model_id": "qwen4-max",
+              "system_prompt_version": "experience-v1",
+              "created_at": "2026-12-22T19:34:28.754Z"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-22T19:34:54.511Z",
+      "updated_at": "2026-12-22T19:34:54.511Z"
+    }
+  ],
+  "issues": [
+    {
+      "issue_id": "ISSUE-EXP-QAZ5-01",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "review_id": "REVIEW-3R7CPQAZ5",
+      "agent_role": "experience",
+      "asset_id": "ASSET-OTHER-L17VZ6LRAA",
+      "design_object": "前幅拉链口袋与侧边插袋组合",
+      "location": {
+        "type": "normalized_bbox",
+        "x": 0.28,
+        "y": 0.38,
+        "width": 0.45,
+        "height": 0.25
+      },
+      "issue_type": "设计价值亮点",
+      "finding_kind": "value",
+      "related_criteria": [
+        "口袋易用性"
+      ],
+      "description": "前置横向拉链袋配合两侧开放式插袋，构建了无需解开主扣即可取物的快捷动线。该布局有效解决了复古翻盖包“取物繁琐”的痛点，符合通勤场景下对手机、交通卡等高频物品的单手盲操需求。",
+      "evidence": [
+        "图4清晰展示了位于主翻盖下方的独立拉链仓及两侧无遮挡插袋结构"
+      ],
+      "potential_impact": "显著提升日常通勤效率，平衡了复古造型与现代功能性之间的矛盾，是支撑“上班/周末双场景”的核心体验点。",
+      "suggestion": "建议保留此分区逻辑；需验证拉链袋内部深度是否足以容纳大屏手机且不影响外部轮廓平整度。",
+      "certainty_label": "confirmed_visible",
+      "required_validation": [
+        "实物样品取物手感测试",
+        "拉链袋内衬材质耐磨性确认"
+      ],
+      "model_provider": "qwen",
+      "model_id": "qwen4-max",
+      "system_prompt_version": "experience-v1",
+      "created_at": "2026-12-22T19:34:28.754Z"
+    },
+    {
+      "issue_id": "ISSUE-EXP-QAZ5-02",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "review_id": "REVIEW-3R7CPQAZ5",
+      "agent_role": "experience",
+      "asset_id": "ASSET-OTHER-KJSUDM9PDG",
+      "design_object": "主仓双皮带针扣开合系统",
+      "location": {
+        "type": "normalized_bbox",
+        "x": 0.25,
+        "y": 0.28,
+        "width": 0.5,
+        "height": 0.15
+      },
+      "issue_type": "使用体验风险",
+      "finding_kind": "risk",
+      "related_criteria": [
+        "口袋易用性",
+        "多场景切换"
+      ],
+      "description": "主仓采用传统双针扣固定，缺乏磁吸或快拆辅助结构，导致高频存取电脑时操作耗时过长。在通勤安检、会议室快速取机等场景下，双手解扣动作会成为明显的体验瓶颈。",
+      "evidence": [
+        "图3显示主翻盖完全依赖两条长皮带的穿孔针扣固定，未见隐藏式磁吸或挂钩等快开结构"
+      ],
+      "potential_impact": "违背Brief中“常用口袋好开”的原则（若用户将电脑视为主仓常取物），可能导致用户在赶时间时放弃使用该包，降低通勤适配度。",
+      "suggestion": "建议在皮带内侧增加隐形强磁吸作为日常闭合手段，针扣仅作为装饰或满载加固时使用；或改用复古风格的钩扣替代针扣。",
+      "certainty_label": "needs_verification",
+      "required_validation": [
+        "开合结构剖面图或五金选型表",
+        "模拟通勤场景下的单手/双手开合计时测试"
+      ],
+      "model_provider": "qwen",
+      "model_id": "qwen4-max",
+      "system_prompt_version": "experience-v1",
+      "created_at": "2026-12-22T19:34:28.754Z"
+    },
+    {
+      "issue_id": "ISSUE-EXP-QAZ5-03",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "review_id": "REVIEW-3R7CPQAZ5",
+      "agent_role": "experience",
+      "asset_id": "ASSET-OTHER-5668X0ELTU",
+      "design_object": "肩带连接处与背部贴合面",
+      "location": {
+        "type": "normalized_bbox",
+        "x": 0.65,
+        "y": 0.1,
+        "width": 0.3,
+        "height": 0.6
+      },
+      "issue_type": "使用体验风险",
+      "finding_kind": "risk",
+      "related_criteria": [
+        "目标用户适配",
+        "电脑收纳"
+      ],
+      "description": "全皮材质包体自重较大，且图示肩带宽度较窄、背部缺乏透气缓冲垫层，长时间背负14-16寸电脑通勤易产生勒肩感与闷热感。现有视觉信息无法确认是否有针对负重的人体工学优化。",
+      "evidence": [
+        "图2侧面视角显示肩带为单层皮革样式，背部接触面平整无凸起缓冲结构，且包体厚度较大"
+      ],
+      "potential_impact": "对于每日携带电脑的通勤用户，舒适度不足可能导致产品被闲置，无法满足“同一只包上班和周末使用”的高频耐用预期。",
+      "suggestion": "需核实肩带实际宽度与填充厚度；建议加宽肩带至4cm以上并复合软垫，背部增加导流槽或三明治网眼衬垫以分散压力。",
+      "certainty_label": "insufficient_data",
+      "required_validation": [
+        "肩带截面结构与填充材料说明",
+        "背部衬垫材质参数",
+        "loaded weight (含电脑) 背负压力分布测试"
+      ],
+      "model_provider": "qwen",
+      "model_id": "qwen4-max",
+      "system_prompt_version": "experience-v1",
+      "created_at": "2026-12-22T19:34:28.754Z"
+    },
+    {
+      "issue_id": "ISSUE-MAN-QAZ5-01",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "review_id": "REVIEW-3R7CPQAZ5",
+      "agent_role": "manufacturing",
+      "asset_id": "ASSET-OTHER-L17VZ6LRAA",
+      "design_object": "前幅口袋与主袋连接区域",
+      "location": {
+        "type": "normalized_bbox",
+        "x": 0.25,
+        "y": 0.35,
+        "width": 0.5,
+        "height": 0.4
+      },
+      "issue_type": "工艺复杂度",
+      "finding_kind": "risk",
+      "related_criteria": [
+        "材料工艺",
+        "工艺复杂度"
+      ],
+      "description": "前幅多层皮革叠加导致缝制厚度激增，需确认设备能力。",
+      "evidence": [
+        "图片显示前幅拉链袋、翻盖口袋与主袋面板存在至少三层皮革叠加，且边缘有明线装饰。"
+      ],
+      "potential_impact": "若皮革厚度超过3.5mm，普通平缝机无法穿透，需使用高头车或铲皮工艺，增加工时与成本；若未做铲皮处理，接缝处易凸起磨损衣物。",
+      "suggestion": "提供皮革厚度规格书，确认重叠区域总厚度是否在标准缝纫设备（如杜克普或重机高头车）加工范围内；建议对重叠边缘进行削薄（Skiving）处理。",
+      "certainty_label": "needs_verification",
+      "required_validation": [
+        "材料厚度参数表",
+        "工厂设备清单确认"
+      ],
+      "model_provider": "qwen",
+      "model_id": "qwen3.8-max",
+      "system_prompt_version": "manufacturing-v1",
+      "created_at": "2026-12-22T19:34:32.350Z"
+    },
+    {
+      "issue_id": "ISSUE-MAN-QAZ5-02",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "review_id": "REVIEW-3R7CPQAZ5",
+      "agent_role": "manufacturing",
+      "asset_id": "ASSET-OTHER-KJSUDM9PDG",
+      "design_object": "顶部卷口与插扣带区域",
+      "location": {
+        "type": "normalized_bbox",
+        "x": 0.2,
+        "y": 0.1,
+        "width": 0.6,
+        "height": 0.25
+      },
+      "issue_type": "设计价值亮点",
+      "finding_kind": "value",
+      "related_criteria": [
+        "外观风格",
+        "目标用户适配"
+      ],
+      "description": "卷口配合双针明线工艺，强化复古工装质感且结构稳固。",
+      "evidence": [
+        "顶部卷口处可见清晰的双排车线，皮带穿过金属日字扣固定，视觉上呈现经典的老式旅行包特征。"
+      ],
+      "potential_impact": "双针线迹不仅美观，还能有效防止卷口边缘散脱，提升耐用性，符合“耐磨耐老化”的预期。",
+      "suggestion": "保持当前双针线距设计，建议指定使用高强度的尼龙邦迪线以匹配粗犷风格并确保强度。",
+      "certainty_label": "confirmed_visible",
+      "required_validation": [],
+      "model_provider": "qwen",
+      "model_id": "qwen3.8-max",
+      "system_prompt_version": "manufacturing-v1",
+      "created_at": "2026-12-22T19:34:32.350Z"
+    },
+    {
+      "issue_id": "ISSUE-MAN-QAZ5-03",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "review_id": "REVIEW-3R7CPQAZ5",
+      "agent_role": "manufacturing",
+      "asset_id": "ASSET-OTHER-5668X0ELTU",
+      "design_object": "肩带连接与背部区域",
+      "location": {
+        "type": "normalized_bbox",
+        "x": 0.7,
+        "y": 0.2,
+        "width": 0.25,
+        "height": 0.6
+      },
+      "issue_type": "结构风险",
+      "finding_kind": "risk",
+      "related_criteria": [
+        "电脑收纳",
+        "多场景切换"
+      ],
+      "description": "未见独立电脑仓开口，卷口结构可能导致取放电脑不便。",
+      "evidence": [
+        "侧面图显示肩带直接缝合于包身，未见明显的背部独立拉链开口；主仓入口依赖顶部卷口解开。"
+      ],
+      "potential_impact": "Brief要求“稳妥放入14-16寸电脑”，若必须解开卷口和插扣才能取电脑，违背“常用口袋好开”的体验目标；且满载时卷口处受力集中，易导致变形。",
+      "suggestion": "核实是否设计有背部独立电脑仓拉链；若无，建议评估在侧边增加拉链开口或在卷口内部增加磁吸快开结构的可行性。",
+      "certainty_label": "needs_verification",
+      "required_validation": [
+        "背面结构图",
+        "内部剖面图"
+      ],
+      "model_provider": "qwen",
+      "model_id": "qwen3.8-max",
+      "system_prompt_version": "manufacturing-v1",
+      "created_at": "2026-12-22T19:34:32.350Z"
+    },
+    {
+      "issue_id": "ISSUE-MAR-QAZ5-01",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "review_id": "REVIEW-3R7CPQAZ5",
+      "agent_role": "market",
+      "asset_id": "ASSET-OTHER-564EB4MGZ9",
+      "design_object": "整体材质与轮廓",
+      "location": {
+        "type": "normalized_bbox",
+        "x": 0.15,
+        "y": 0.1,
+        "width": 0.7,
+        "height": 0.8
+      },
+      "issue_type": "设计价值亮点",
+      "finding_kind": "value",
+      "related_criteria": [
+        "外观风格",
+        "目标用户适配"
+      ],
+      "description": "疯马皮纹理与卷口造型精准击中复古工装受众审美，具备高溢价潜力。",
+      "evidence": [
+        "图片可见明显的皮革自然纹理与做旧色泽",
+        "Brief提及目标用户喜欢复古工装和皮具"
+      ],
+      "potential_impact": "极强的视觉吸引力有助于在同类竞品中建立差异化，符合“老式旅行包”的情感价值定位。",
+      "suggestion": "营销时强调皮革随时间产生的包浆变化（Patina），强化“越用越有味道”的用户粘性。",
+      "certainty_label": "confirmed_visible",
+      "required_validation": [],
+      "model_provider": "qwen",
+      "model_id": "qwen3.8-max",
+      "system_prompt_version": "market-v1",
+      "created_at": "2026-12-22T19:34:31.483Z"
+    },
+    {
+      "issue_id": "ISSUE-MAR-QAZ5-02",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "review_id": "REVIEW-3R7CPQAZ5",
+      "agent_role": "market",
+      "asset_id": "ASSET-OTHER-L17VZ6LRAA",
+      "design_object": "前幅主口袋扣具",
+      "location": {
+        "type": "normalized_bbox",
+        "x": 0.38,
+        "y": 0.55,
+        "width": 0.2,
+        "height": 0.25
+      },
+      "issue_type": "使用体验风险",
+      "finding_kind": "risk",
+      "related_criteria": [
+        "口袋易用性"
+      ],
+      "description": "前袋采用皮带针扣闭合，单手操作繁琐，违背通勤场景“好开、好找”的核心需求。",
+      "evidence": [
+        "图1/2/4显示前袋为传统的皮带穿过针扣结构",
+        "Brief明确要求“常用口袋要好开”"
+      ],
+      "potential_impact": "通勤途中取放物品（如门禁卡、耳机）效率极低，可能导致用户闲置该口袋或产生挫败感，降低产品复购率。",
+      "suggestion": "建议改为磁吸扣隐藏于皮带下，或使用复古风格的龙虾扣/插扣，保留外观的同时提升开合效率。",
+      "certainty_label": "needs_verification",
+      "required_validation": [
+        "确认是否有磁吸辅助结构",
+        "进行单手开合测试"
+      ],
+      "model_provider": "qwen",
+      "model_id": "qwen3.8-max",
+      "system_prompt_version": "market-v1",
+      "created_at": "2026-12-22T19:34:31.483Z"
+    },
+    {
+      "issue_id": "ISSUE-MAR-QAZ5-03",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "review_id": "REVIEW-3R7CPQAZ5",
+      "agent_role": "market",
+      "asset_id": "ASSET-OTHER-5668X0ELTU",
+      "design_object": "背负系统与侧面",
+      "location": {
+        "type": "normalized_bbox",
+        "x": 0.7,
+        "y": 0.2,
+        "width": 0.25,
+        "height": 0.6
+      },
+      "issue_type": "定位偏差",
+      "finding_kind": "risk",
+      "related_criteria": [
+        "目标用户适配",
+        "电脑收纳"
+      ],
+      "description": "全皮结构暗示高自重，且未见背部缓冲与独立电脑仓证据，存在劝退通勤用户的风险。",
+      "evidence": [
+        "图2显示肩带较宽但背部细节不可见",
+        "Brief要求带电脑通勤",
+        "未提供剖面图或尺寸"
+      ],
+      "potential_impact": "若包身自重超过1.5kg且缺乏背部透气海绵，叠加16寸电脑后总重将超出舒适阈值，导致“只能周末用，无法上班背”的定位偏差。",
+      "suggestion": "必须补充背部透气棉层设计；明确电脑仓是否为悬浮式独立隔层；需提供空包重量数据以评估市场接受度。",
+      "certainty_label": "insufficient_data",
+      "required_validation": [
+        "背部结构爆炸图",
+        "空包称重数据",
+        "电脑仓剖面图"
+      ],
+      "model_provider": "qwen",
+      "model_id": "qwen3.8-max",
+      "system_prompt_version": "market-v1",
+      "created_at": "2026-12-22T19:34:31.483Z"
+    },
+    {
+      "issue_id": "ISSUE-STR-QAZ5-01",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "review_id": "REVIEW-3R7CPQAZ5",
+      "agent_role": "structure",
+      "asset_id": "ASSET-OTHER-L17VZ6LRAA",
+      "design_object": "前部口袋分区与复古旅行包主结构",
+      "location": {
+        "type": "normalized_bbox",
+        "x": 0.24,
+        "y": 0.33,
+        "width": 0.38,
+        "height": 0.31
+      },
+      "issue_type": "设计价值亮点",
+      "finding_kind": "value",
+      "related_criteria": [
+        "外观风格",
+        "口袋易用性",
+        "目标用户适配"
+      ],
+      "description": "前部多层口袋分区直观，强化了老式旅行包的实用识别。横向拉链袋与下方翻盖小袋、两侧敞口袋形成清晰的小物取放层级，前袋位于正面主视觉区，用户无需翻找即可定位常用口袋；卷盖加双竖带构成经典旅行包轮廓，符合复古工装/皮具偏好。",
+      "evidence": [
+        "图4正面：卷盖与两条竖向皮带贯穿盖面；前部上方为横向拉链袋，下方为带竖向皮带与金属针扣的翻盖小袋，左右各一敞口侧袋。",
+        "图1、图3同样可见前部拉链袋+翻盖小袋+双侧袋的组合，前袋位置一致。"
+      ],
+      "potential_impact": "正向：提升目标用户对复古旅行包风格的识别与常用口袋的直觉可达性；结构语言统一有利于产品系列化。",
+      "suggestion": "保留前部三个分区层级与卷盖轮廓；在细化设计中优先保证前袋开口宽度、拉链顺滑度与侧袋深度，不因复古造型牺牲取物效率。",
+      "certainty_label": "confirmed_visible",
+      "required_validation": [
+        "补充口袋内部尺寸与开口尺寸图，验证手机/钥匙/卡包等常用物取放空间。",
+        "提供拉链与针扣规格及材料，验证单手开合与耐磨性。"
+      ],
+      "model_provider": "deepseek",
+      "model_id": "deepseek-flash",
+      "system_prompt_version": "structure-v1",
+      "created_at": "2026-12-22T19:34:54.360Z"
+    },
+    {
+      "issue_id": "ISSUE-STR-QAZ5-02",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "review_id": "REVIEW-3R7CPQAZ5",
+      "agent_role": "structure",
+      "asset_id": "ASSET-OTHER-KJSUDM9PDG",
+      "design_object": "翻盖双竖带扣具与前袋扣合结构",
+      "location": {
+        "type": "normalized_bbox",
+        "x": 0.22,
+        "y": 0.27,
+        "width": 0.51,
+        "height": 0.32
+      },
+      "issue_type": "结构风险",
+      "finding_kind": "risk",
+      "related_criteria": [
+        "口袋易用性",
+        "材料工艺",
+        "多场景切换"
+      ],
+      "description": "多视图的翻盖扣具与前袋扣合方案不一致，结构尚未收敛。图3（并与图2背面一致）翻盖双竖带设方形针扣、前小袋仅铆钉皮带无扣；图1、图4翻盖竖带以铆钉/钉扣固定、前小袋改为针扣带。两套方案的五金BOM、开合步骤与缝制工序不同，且图3主仓需解开两侧针扣再翻卷盖，前袋针扣亦增加操作步骤，与通勤单手快速取物目标有差距。",
+      "evidence": [
+        "图3：翻盖下方左右各一黄铜方形针扣；前袋竖向皮带只有两枚铆钉，无金属扣。",
+        "图1、图4：翻盖双竖带在盖下以铆钉/钉扣定位，无方形针扣；前袋竖向皮带带金属针扣。",
+        "图2背面视角右侧竖带可见方形扣，与图3更接近，但肩带为深色，整体方案未统一。"
+      ],
+      "potential_impact": "若未明确最终方案，易导致五金BOM错配、缝制工序混乱与样品外观不一致；主仓多扣开合会降低频繁取电脑/物品的效率，前袋针扣不利单手开合。",
+      "suggestion": "尽快锁定唯一结构方案并出五金BOM；若保留卷盖双带，考虑改为磁吸+单点隐藏扣或快速释放扣以减少开合步骤；常用前袋优先采用磁吸/拉链，针扣仅作装饰或改为快拆五金。",
+      "certainty_label": "confirmed_visible",
+      "required_validation": [
+        "确认四图是否为同一最终方案的不同配置；若为变体，需明确主推款与SKU差异。",
+        "补充五金规格、开启力与开合步骤人机验证（模拟通勤单手取物）。",
+        "输出最终装配图与BOM，核对左右对称件与缝线加固位置。"
+      ],
+      "model_provider": "deepseek",
+      "model_id": "deepseek-flash",
+      "system_prompt_version": "structure-v1",
+      "created_at": "2026-12-22T19:34:54.360Z"
+    },
+    {
+      "issue_id": "ISSUE-STR-QAZ5-03",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "review_id": "REVIEW-3R7CPQAZ5",
+      "agent_role": "structure",
+      "asset_id": "ASSET-OTHER-5668X0ELTU",
+      "design_object": "肩带/提手连接区域与电脑收纳结构",
+      "location": {
+        "type": "normalized_bbox",
+        "x": 0.6,
+        "y": 0.02,
+        "width": 0.39,
+        "height": 0.84
+      },
+      "issue_type": "结构风险",
+      "finding_kind": "risk",
+      "related_criteria": [
+        "电脑收纳",
+        "多场景切换",
+        "材料工艺",
+        "目标用户适配"
+      ],
+      "description": "肩带提手连接与电脑独立隔层的关键结构均未被验证。所有正面图只显示顶部单条弧形提手，固定点被卷盖遮挡，无法确认是固定在主背板还是翻盖上；图2显示双肩带连接背部上沿与底侧，但未见明确快拆扣具、连接加固（套结/铆钉/补强片）及可拆结构。四图均无内部或背面开口，无法确认14–16寸独立缓冲电脑仓及其取放路径；若须经卷盖主仓取电脑，步骤偏多且缓冲保护无法判断。",
+      "evidence": [
+        "图1、图3、图4：顶部短提手为单条弧形皮革带，其根部被卷盖遮挡，连接归属不可见。",
+        "图2：背面可见两条深色肩带，上部汇聚于包背顶部，下部以调节扣连接侧底；未见快拆钩扣与可拆连接件，也无背部电脑仓拉链。",
+        "所有图片均无内部展开图、剖面或电脑仓开口，材料说明与尺寸资料未提供。"
+      ],
+      "potential_impact": "肩带/提手若仅固定在卷盖或单层背片，提拉或负重时存在撕裂、铆钉拔出风险；无快拆结构难以实现通勤/周末快速切换；电脑仓缺失将直接影响核心目标用户适配。",
+      "suggestion": "补充结构剖视图与背部正视图：明确提手锚定在主背板/承重片上，肩带连接采用补强片+套结/铆钉并用可拆钩扣；若尚未设置独立电脑仓，应在贴背侧增设带缓冲的独立拉链仓（适配14–16寸），并确保开口独立于主仓。",
+      "certainty_label": "needs_verification",
+      "required_validation": [
+        "提供内部结构展开图/纵剖面图，标注电脑仓位置、缓冲材料与开口方式。",
+        "提供肩带/提手连接节点放大图与材料厚度、缝线/铆钉规格。",
+        "补充14–16寸电脑装入后的静态与动态负重测试、提手及肩带连接强度测试。",
+        "验证肩带可拆五金（钩扣/日字扣）规格与操作力，以及通勤/周末切换步骤。"
+      ],
+      "model_provider": "deepseek",
+      "model_id": "deepseek-flash",
+      "system_prompt_version": "structure-v1",
+      "created_at": "2026-12-22T19:34:54.360Z"
+    }
+  ],
+  "crossExaminations": [],
+  "consolidatedIssues": [],
+  "decisions": [],
+  "criteria": [
+    {
+      "criterion_id": "CRIT-QKNA-01",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "dimension": "目标用户适配",
+      "description": "面向带笔记本通勤、偏好复古工装与皮具的用户",
+      "source_type": "requirement",
+      "source_detail": "需求文件",
+      "priority": "core",
+      "confirmed": true,
+      "created_at": "2026-12-22T19:33:42.022Z",
+      "updated_at": "2026-12-22T19:33:42.022Z"
+    },
+    {
+      "criterion_id": "CRIT-QKNB-02",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "dimension": "外观风格",
+      "description": "呈现老式旅行包轮廓与复古粗犷的帆布或皮革质感",
+      "source_type": "requirement",
+      "source_detail": "需求文件",
+      "priority": "core",
+      "confirmed": true,
+      "created_at": "2026-12-22T19:33:42.022Z",
+      "updated_at": "2026-12-22T19:33:42.022Z"
+    },
+    {
+      "criterion_id": "CRIT-QKNB-03",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "dimension": "电脑收纳",
+      "description": "设有带缓冲的独立笔记本隔层，可稳妥放入14–16寸电脑",
+      "source_type": "requirement",
+      "source_detail": "需求文件",
+      "priority": "core",
+      "confirmed": true,
+      "created_at": "2026-12-22T19:33:42.022Z",
+      "updated_at": "2026-12-22T19:33:42.022Z"
+    },
+    {
+      "criterion_id": "CRIT-QKNB-04",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "dimension": "口袋易用性",
+      "description": "常用口袋位置直觉、单手可开合，取物不用翻找",
+      "source_type": "requirement",
+      "source_detail": "需求文件",
+      "priority": "core",
+      "confirmed": true,
+      "created_at": "2026-12-22T19:33:42.022Z",
+      "updated_at": "2026-12-22T19:33:42.022Z"
+    },
+    {
+      "criterion_id": "CRIT-QKNB-05",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "dimension": "多场景切换",
+      "description": "可用可拆肩带等方式在通勤与周末出行间自由切换",
+      "source_type": "requirement",
+      "source_detail": "需求文件",
+      "priority": "important",
+      "confirmed": true,
+      "created_at": "2026-12-22T19:33:42.022Z",
+      "updated_at": "2026-12-22T19:33:42.022Z"
+    },
+    {
+      "criterion_id": "CRIT-QKNB-06",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "dimension": "材料工艺",
+      "description": "主料与五金耐磨耐老化，关键部件可维修或更换",
+      "source_type": "domain_knowledge",
+      "source_detail": "专业知识·待验证",
+      "priority": "important",
+      "confirmed": true,
+      "created_at": "2026-12-22T19:33:42.022Z",
+      "updated_at": "2026-12-22T19:33:42.022Z"
+    },
+    {
+      "criterion_id": "CRIT-R8B4-01",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "dimension": "目标用户适配",
+      "description": "双肩包需同时满足电脑通勤与周末短途双场景使用",
+      "source_type": "requirement",
+      "source_detail": "需求文件",
+      "priority": "core",
+      "confirmed": true,
+      "created_at": "2026-12-22T20:02:12.304Z",
+      "updated_at": "2026-12-22T20:02:12.304Z"
+    },
+    {
+      "criterion_id": "CRIT-R8B5-02",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "dimension": "外观风格",
+      "description": "整体呈复古工装皮具气质，允许粗犷但比例协调",
+      "source_type": "requirement",
+      "source_detail": "需求文件",
+      "priority": "core",
+      "confirmed": true,
+      "created_at": "2026-12-22T20:02:12.304Z",
+      "updated_at": "2026-12-22T20:02:12.304Z"
+    },
+    {
+      "criterion_id": "CRIT-R8B5-03",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "dimension": "识别特征",
+      "description": "两枚低光泽古铜龙虾扣置于正面，构成主要视觉识别点",
+      "source_type": "client_feedback",
+      "source_detail": "客户反馈",
+      "priority": "core",
+      "confirmed": true,
+      "created_at": "2026-12-22T20:02:12.304Z",
+      "updated_at": "2026-12-22T20:02:12.304Z"
+    },
+    {
+      "criterion_id": "CRIT-R8B5-04",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "dimension": "收纳与快取",
+      "description": "前袋需能单手快取手机、钥匙等小物，开口好找易开合",
+      "source_type": "client_feedback",
+      "source_detail": "客户反馈",
+      "priority": "core",
+      "confirmed": true,
+      "created_at": "2026-12-22T20:02:12.304Z",
+      "updated_at": "2026-12-22T20:02:12.304Z"
+    },
+    {
+      "criterion_id": "CRIT-R8B5-05",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "dimension": "材料工艺",
+      "description": "以疯马皮为主材，兼顾复古质感、耐磨与整包重量控制",
+      "source_type": "client_feedback",
+      "source_detail": "客户反馈",
+      "priority": "important",
+      "confirmed": true,
+      "created_at": "2026-12-22T20:02:12.304Z",
+      "updated_at": "2026-12-22T20:02:12.304Z"
+    },
+    {
+      "criterion_id": "CRIT-R8B5-06",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "dimension": "背负结构",
+      "description": "双肩背负贴合肩背，装电脑后长时间背负不压肩",
+      "source_type": "domain_knowledge",
+      "source_detail": "专业知识·待验证",
+      "priority": "important",
+      "confirmed": true,
+      "created_at": "2026-12-22T20:02:12.304Z",
+      "updated_at": "2026-12-22T20:02:12.304Z"
+    }
+  ],
+  "tierFeedbacks": [
+    {
+      "tier": "team",
+      "author": "团队内审",
+      "content": "两枚低光泽古铜龙虾扣是正面的主要识别点",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "feedback_id": "FB-QJ340CJNCT",
+      "created_at": "2026-12-22T20:01:39.616Z"
+    },
+    {
+      "tier": "client",
+      "author": "客户反馈",
+      "content": "客户表达做一只适合日常通勤和周末出门的复古疯马皮双肩包。前袋用于快取手机、钥匙等小物",
+      "project_id": "PROJECT-W7MK2ESMX0",
+      "feedback_id": "FB-QA2KXEE8FF",
+      "created_at": "2026-12-22T20:01:27.932Z"
+    }
+  ],
+  "iterationTasks": [],
+  "canvasLayout": {
+    "ASSET-OTHER-L17VZ6LRAA": {
+      "x": 412,
+      "y": 2440,
+      "w": 460,
+      "h": 460
+    },
+    "ASSET-OTHER-567Z3ZO8EX": {
+      "x": 3380,
+      "y": 110,
+      "w": 460,
+      "h": 460
+    },
+    "ASSET-OTHER-566PMQRNC0": {
+      "x": 2280,
+      "y": 734,
+      "w": 460,
+      "h": 460
+    },
+    "ASSET-OTHER-567B3Y2I9Y": {
+      "x": 2830,
+      "y": 110,
+      "w": 460,
+      "h": 460
+    },
+    "ASSET-OTHER-MP3Z9GB4ML": {
+      "x": 669,
+      "y": 3185,
+      "w": 460,
+      "h": 460
+    },
+    "ASSET-FRONT-563C3DV00W": {
+      "x": 80,
+      "y": 110,
+      "w": 460,
+      "h": 460
+    },
+    "ASSET-OTHER-KUJEM8XZ44": {
+      "x": 153,
+      "y": 3179,
+      "w": 460,
+      "h": 460
+    },
+    "ASSET-OTHER-568M693WZ3": {
+      "x": 3930,
+      "y": 110,
+      "w": 460,
+      "h": 460
+    },
+    "ASSET-OTHER-564EB4MGZ9": {
+      "x": -429,
+      "y": 1906,
+      "w": 460,
+      "h": 460
+    },
+    "ASSET-OTHER-565OKFYDQ1": {
+      "x": 2280,
+      "y": 110,
+      "w": 460,
+      "h": 460
+    },
+    "ASSET-OTHER-563SURQ510": {
+      "x": 630,
+      "y": 110,
+      "w": 460,
+      "h": 460
+    },
+    "ASSET-OTHER-N9SGMUUXUL": {
+      "x": -366,
+      "y": 3185,
+      "w": 460,
+      "h": 460
+    },
+    "ASSET-OTHER-5668X0ELTU": {
+      "x": 360,
+      "y": 1907,
+      "w": 460,
+      "h": 460
+    },
+    "ASSET-OTHER-5651RU6H1C": {
+      "x": 1730,
+      "y": 110,
+      "w": 460,
+      "h": 460
+    },
+    "ASSET-OTHER-KJSUDM9PDG": {
+      "x": -439,
+      "y": 2396,
+      "w": 460,
+      "h": 460
+    }
+  }
+}
